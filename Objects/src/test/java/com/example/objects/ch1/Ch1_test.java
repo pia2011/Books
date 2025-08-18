@@ -1,11 +1,10 @@
 package com.example.objects.ch1;
 
-import org.assertj.core.api.Assertions;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-public class CH_1_Test {
+public class Ch1_test {
 
     @Test
     void 정상_동작_테스트() throws Exception {
